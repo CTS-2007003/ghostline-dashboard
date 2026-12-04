@@ -2,10 +2,10 @@
   "username": "Bhagyashree30121997",
   "display_name": "Bhagyashree",
   "team": "WNM",
-  "total_lines_written": 61,
+  "total_lines_written": 2235,
   "total_ai_lines": 0,
-  "dev_lines_written": 60,
-  "test_lines_written": 1,
+  "dev_lines_written": 1836,
+  "test_lines_written": 399,
   "history": [
     {
       "date": "2026-11-05",
@@ -20,7 +20,14 @@
       "ai": 0,
       "dev": 40,
       "test": 1
+    },
+    {
+      "date": "2026-12-04",
+      "total": 2174,
+      "ai": 0,
+      "dev": 1776,
+      "test": 398
     }
   ],
-  "last_updated": "2026-12-02T00:31:22+05:30"
+  "last_updated": "2026-12-04T21:40:07+05:30"
 }
